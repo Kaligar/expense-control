@@ -232,3 +232,4 @@ Check the file [release-notes.md](./release-notes.md).
 
 The Full Stack FastAPI Template is licensed under the terms of the MIT license.
 # expense-control
+# expense-control
